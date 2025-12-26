@@ -1,0 +1,35 @@
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+body {
+            font-family: Arial, sans-serif;
+            line-height: 1.5;
+            background-color: #f4f4f4;
+            margin: 0;
+        font-family: Arial, sans-serif;
+        }
+        
+        header {
+            background-color: #ffebcd;
+        }
+
+        nav {
+        background-color:#ffebcd;
+    }
+    
+    nav ul {
+        list-style: none;       /* Remove bullets */
+        margin: 0;
+        padding: 0;
+        display: flex;          /* Arrange items in a row */
+    }
+
+    header, nav, main, article, section, aside, footer {
+            border: 2px solid #333; /* Border for box model visualization */
+            padding: 20px;          /* Padding inside the box */
+            margin: 10px;           /* Space outside the box */
+            background-color: white;
+        }
